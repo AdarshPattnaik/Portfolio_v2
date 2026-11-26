@@ -22,12 +22,12 @@ export const aboutData = {
   title: "About Me",
   subtitle: "Turning complex problems into elegant solutions",
   description: [
-    "I'm a passionate Full Stack Developer with a deep love for creating seamless digital experiences. With expertise spanning both frontend and backend technologies, I bring ideas to life through clean code and thoughtful architecture.",
-    "When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or diving into design systems that push the boundaries of what's possible on the web.",
-    "I believe in writing code that not only works but tells a story — every function, every component, every pixel has a purpose.",
+    "I'm a Business Operations Associate and Full Stack Developer with a strong passion for bridging technical engineering and operational strategy. With hands-on expertise spanning both the business and tech domains, I bring ideas to life through scalable code, efficient workflows, and thoughtful architecture.",
+    "Whether I'm optimizing business processes, coordinating cross-functional initiatives, or building modern web applications, I focus on driving measurable growth and solving complex challenges. When I'm not developing or strategizing, you'll find me exploring emerging technologies and refining systems that push boundaries.",
+    "I believe in creating solutions that not only perform seamlessly but deliver real business impact — where every line of code, operational decision, and interface design serves a clear purpose.",
   ],
   stats: [
-    { label: "Years Experience", value: totalExperienceYears },
+    { label: "Years Experience", value: 2 },
     { label: "Projects Completed", value: 30 },
     { label: "Technologies", value: totalTechnologiesCount },
     { label: "Cups of Coffee", value: 2500 },

@@ -27,6 +27,10 @@ export const skillsData = {
       skills: ["NoSQL", "MongoDB"]
     },
     {
+      name: "Business Operations",
+      skills: ["Process Optimization", "Client Coordination", "Technical Documentation", "Logistics & Workflow"]
+    },
+    {
       name: "3D Modeling",
       skills: ["Three.js", "Solidworks (Intermediate)", "Blender (Basics)"]
     },

@@ -513,27 +513,52 @@ export default function HeroSection() {
         initial={{ opacity: 0, x: -20 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ delay: 1, duration: 0.8 }}
-        className="absolute top-6 left-4 sm:top-8 sm:left-6 md:top-10 md:left-10 z-20 pointer-events-none flex flex-col gap-3 sm:gap-4 items-start"
+        className="absolute top-6 left-4 sm:top-8 sm:left-6 md:top-10 md:left-10 z-20 pointer-events-none flex flex-col gap-2.5 sm:gap-3 items-start"
       >
-        <div className="flex items-center gap-3">
-          <motion.div
-            animate={{ 
-              filter: [
-                "drop-shadow(0 0 4px rgba(59,130,246,0.3))",
-                "drop-shadow(0 0 10px rgba(59,130,246,0.6))",
-                "drop-shadow(0 0 4px rgba(59,130,246,0.3))"
-              ]
-            }}
-            transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-          >
-            <svg className="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <polyline points="16 18 22 12 16 6" />
-              <polyline points="8 6 2 12 8 18" />
-            </svg>
-          </motion.div>
-          <span className="text-[#777777] text-[10px] sm:text-xs font-bold tracking-[0.2em] uppercase">
-            Full Stack Engineer
-          </span>
+        <div className="flex flex-col gap-1.5 sm:gap-2">
+          {/* Business Operations Associate with Business Icon */}
+          <div className="flex items-center gap-2.5">
+            <motion.div
+              animate={{ 
+                filter: [
+                  "drop-shadow(0 0 4px rgba(59,130,246,0.3))",
+                  "drop-shadow(0 0 10px rgba(59,130,246,0.6))",
+                  "drop-shadow(0 0 4px rgba(59,130,246,0.3))"
+                ]
+              }}
+              transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+            >
+              <svg className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+              </svg>
+            </motion.div>
+            <span className="text-[#777777] text-[10px] sm:text-xs font-bold tracking-[0.2em] uppercase">
+              Business Operations Associate
+            </span>
+          </div>
+
+          {/* Full Stack Engineer with Code Icon */}
+          <div className="flex items-center gap-2.5">
+            <motion.div
+              animate={{ 
+                filter: [
+                  "drop-shadow(0 0 4px rgba(59,130,246,0.3))",
+                  "drop-shadow(0 0 10px rgba(59,130,246,0.6))",
+                  "drop-shadow(0 0 4px rgba(59,130,246,0.3))"
+                ]
+              }}
+              transition={{ duration: 3, repeat: Infinity, ease: "easeInOut", delay: 1.5 }}
+            >
+              <svg className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </motion.div>
+            <span className="text-[#777777] text-[10px] sm:text-xs font-bold tracking-[0.2em] uppercase">
+              Full Stack Engineer
+            </span>
+          </div>
         </div>
 
         {/* Mobile Clock: only visible on small screens to avoid hamburger overlap */}

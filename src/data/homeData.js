@@ -3,6 +3,7 @@ export const homeData = {
   name: "Adarsh Pattnaik",
   roles: [
     "Full Stack Developer",
+    "Business Operations Associate",
     "UI/UX Enthusiast",
     "Problem Solver",
     "Tech Innovator",

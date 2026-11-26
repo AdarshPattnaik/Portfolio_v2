@@ -43,7 +43,7 @@ function WorkCard({ item, index }) {
         className="flex flex-col h-full"
       >
         {/* Top Image Preview */}
-        <div className="relative w-full h-44 sm:h-56 md:h-64 rounded-xl overflow-hidden mb-3 sm:mb-4 bg-[#0a0a0d] border border-white/5">
+        <div className="relative w-full h-48 sm:h-60 md:h-72 rounded-xl overflow-hidden mb-3 sm:mb-4 bg-[#0a0a0d] border border-white/5">
           <img
             src={item.image}
             alt={item.title}
@@ -87,6 +87,8 @@ function WorkCard({ item, index }) {
 }
 
 export default function ClientWorkSection() {
+  const isSingle = clientWorkData.clientWorks.length === 1;
+
   return (
     <section id="client-work" className="relative py-16 sm:py-24 md:py-32 px-4 sm:px-6 overflow-hidden">
       {/* Background Ambient Glow */}
@@ -125,8 +127,8 @@ export default function ClientWorkSection() {
         </div>
 
         {/* Outer Grid Container Box */}
-        <div className="p-4 sm:p-8 rounded-3xl border border-white/10 bg-[#0d0d11]/90 backdrop-blur-md">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className={`p-4 sm:p-8 rounded-3xl border border-white/10 bg-[#0d0d11]/90 backdrop-blur-md ${isSingle ? "max-w-2xl mx-auto" : ""}`}>
+          <div className={`grid gap-6 ${isSingle ? "grid-cols-1" : "grid-cols-1 md:grid-cols-2 lg:grid-cols-3"}`}>
             {clientWorkData.clientWorks.map((item, i) => (
               <WorkCard key={item.id} item={item} index={i} />
             ))}

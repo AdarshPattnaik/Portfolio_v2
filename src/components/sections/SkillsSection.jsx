@@ -16,7 +16,7 @@ import {
   SiReplit, SiFigma, SiCodesandbox, SiDocker,
   SiDassaultsystemes,
 } from "react-icons/si";
-import { FaJava, FaDatabase, FaStar, FaKey } from "react-icons/fa";
+import { FaJava, FaDatabase, FaStar, FaKey, FaBriefcase, FaHandshake, FaFileAlt, FaCogs } from "react-icons/fa";
 import { TbApi } from "react-icons/tb";
 import { VscCode, VscVscode } from "react-icons/vsc";
 
@@ -61,6 +61,12 @@ const skillIconMap = {
   // Database
   "NoSQL":    { icon: FaDatabase,  color: "#47A248" },
   "MongoDB":  { icon: SiMongodb,   color: "#47A248" },
+
+  // Business Operations
+  "Process Optimization":    { icon: FaCogs,       color: "#38BDF8" },
+  "Client Coordination":     { icon: FaHandshake,  color: "#34D399" },
+  "Technical Documentation": { icon: FaFileAlt,    color: "#FBBF24" },
+  "Logistics & Workflow":    { icon: FaBriefcase,  color: "#A78BFA" },
 
   // 3D Modeling
   "Three.js":                  { icon: SiThreedotjs,          color: "#ffffff" },
